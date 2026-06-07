@@ -1,7 +1,8 @@
 ## Hey, I'm Cameron
 
-Engineer learning by building. I ship paper-first, document the war stories,
-and try to leave breadcrumbs for whoever's one step behind me.
+Data center infrastructure tech by day, engineer-learning-by-building by night.
+I ship paper-first, document the war stories, and try to leave breadcrumbs for
+whoever's one step behind me.
 
 ### What I'm working on right now
 
@@ -10,11 +11,18 @@ and try to leave breadcrumbs for whoever's one step behind me.
   any live capital touches the system.
 - **AI agent simulations** — a single-file world where Claude-driven agents
   talk to each other and react to events.
-- **An indie health app** — patient tooling for a chronic illness
-  (this one's personal).
+- **Accessibility-first app work** — patient-support tooling for people
+  managing a chronic condition.
 
-### Coming soon
+### Reusable patterns
 
-First Build-in-Public post drops shortly: a war story about diagnosing a
-`ccxt` socket-hang that quietly killed 1,262 trade attempts in 24 hours,
-and the auto-recovering quarantine pattern that fixed it.
+Small, dependency-light patterns pulled out of real incidents — each README
+explains what broke, why, and when to reach for it:
+
+- **[ccxt-auto-recovering-quarantine](https://github.com/CR8C0NT1NUM/ccxt-auto-recovering-quarantine)**
+  — sideline a flaky resource after N failures, auto-recover after a cooldown.
+  Born from a socket-hang that silently wedged 9 of 14 trading symbols for
+  10 hours.
+- **[desktop-app-cli-launcher](https://github.com/CR8C0NT1NUM/desktop-app-cli-launcher)**
+  — the four gotchas (PATH, detection, survival, logging) that only bite once
+  you package an Electron app into a real `.app`.
